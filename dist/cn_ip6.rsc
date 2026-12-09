@@ -76,6 +76,7 @@ add list=cn_ip_cidr address=2001:df7:1480::/48
 add list=cn_ip_cidr address=2001:df7:6600::/48
 add list=cn_ip_cidr address=2001:df7:d940::/48
 add list=cn_ip_cidr address=2001:df7:e580::/48
+add list=cn_ip_cidr address=2001:df7:fd40::/48
 add list=cn_ip_cidr address=2001:e08::/32
 add list=cn_ip_cidr address=2001:e18::/32
 add list=cn_ip_cidr address=2001:e80::/32
