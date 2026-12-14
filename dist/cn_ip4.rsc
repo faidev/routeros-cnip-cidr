@@ -3502,7 +3502,6 @@ add list=cn_ip_cidr address=137.59.59.0/24
 add list=cn_ip_cidr address=137.59.88.0/22
 add list=cn_ip_cidr address=138.252.72.0/23
 add list=cn_ip_cidr address=138.252.78.0/23
-add list=cn_ip_cidr address=138.252.96.0/23
 add list=cn_ip_cidr address=138.252.118.0/23
 add list=cn_ip_cidr address=138.252.162.0/23
 add list=cn_ip_cidr address=139.5.56.0/21
