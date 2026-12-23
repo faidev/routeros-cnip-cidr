@@ -1987,7 +1987,7 @@ add list=cn_ip_cidr address=2407:fc80::/32
 add list=cn_ip_cidr address=2407:fd80::/32
 add list=cn_ip_cidr address=2408:4000::/22
 add list=cn_ip_cidr address=2408:6000::/24
-add list=cn_ip_cidr address=2408:8000::/20
+add list=cn_ip_cidr address=2408:8000::/17
 add list=cn_ip_cidr address=2409:1000::/20
 add list=cn_ip_cidr address=2409:2000::/21
 add list=cn_ip_cidr address=2409:6000::/20
